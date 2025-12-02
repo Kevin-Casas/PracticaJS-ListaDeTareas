@@ -1,0 +1,22 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: 'Poppins, sans-serif';
+    box-sizing: border-box;
+}
+/*Efecto: Color azul en esquina superior izquierda se va transformando en violeta hasta llegar a esquina inferior derecha*/
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #153677, #4e085f);
+    padding: 10px;
+}
+/*Efecto: Contenedor blanco rectangular con bordes redondeados*/
+.listaDeTareas {
+    width: 100%;
+    max-width: 540px;
+    background: #fff;
+    margin: 100px auto 20px;
+    padding: 40px 20px 70px;
+    border-radius: 10px;
+}
