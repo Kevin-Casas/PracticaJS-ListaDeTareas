@@ -7,9 +7,17 @@
   </head>
   <body>
     <div class="container">
-        <div class="listaDeTareas">
-            <h2>Lista de Tareas <img src="Imagenes/ImagenLista.png"></h2>
+      <div class="listaDeTareas">
+        <h2>Lista de Tareas <img src="Imagenes/ImagenLista.png" /></h2>
+        <div class="row">
+          <input type="text" id="input" placeholder="Tarea" />
+          <button onclick="agregarTarea()">Agregar</button>
         </div>
+        <ul id="contenedorDeLista">
+          <!-- <li class="chequeada">Tarea 1</li> -->
+        </ul>
+      </div>
     </div>
+    <script src="script.js"></script>
   </body>
 </html>
